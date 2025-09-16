@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  /* background-color: rgb(25, 3, 45); */
+  background-color: rgb(209, 166, 246);
+
+  /* display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; */
+  animation-name: body_shake;
+  animation-duration: 1.2s;
+  animation-timing-function: cubic-bezier(0.77, 0, 0.175, 1);
+  animation-iteration-count: 1;
+  animation-direction: alternate;
+}
+@keyframes body_shake {
+  from {
+    opacity: 0.8;
+    transform: scale(0.8);
+    background-color: rgb(209, 166, 246);
+    transform: translate(-100px);
+    /* transform: rotate(0deg); */
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    /* background-color: rgb(25, 3, 45); */
+    background-color: rgb(209, 166, 246);
+
+    transform: translate(center);
+    /* transform: rotate(360deg); */
+  }
+}
+
+.outter {
+  height: 100vh;
+  width: 100%;
+  transition-property: all;
+  transition-timing-function: linear;
+  transition-duration: 0.3s;
+  margin-top: 1.5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.outter:hover {
+  box-shadow: 50px 30px 30px white;
+  border-radius: 70px;
+}
+h2 {
+  color: white;
+}
+
+.login_form {
+  width: 300px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-top: 20px;
+  background-color: rgb(0, 0, 0);
+  border: 3px solid blueviolet;
+  border: 10px solid white;
+  border-radius: 60px;
+  box-shadow: 50px 30px 30px blueviolet;
+  animation-name: anime;
+  animation-duration: 1.2s;
+  animation-timing-function: cubic-bezier(0.77, 0, 0.175, 1);
+  animation-iteration-count: 1;
+  animation-direction: alternate;
+}
+
+.inputBox {
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  justify-content: center;
+}
+.password-icon2 {
+  display: none;
+}
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.password-wrapper .passCheck {
+  width: 100%;
+  padding-right: 40px;
+}
+.password-icon {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  padding: 4px;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+}
+
+input {
+  width: 70%;
+  height: 30px;
+  background-color: white;
+  border: 3px dotted rgb(83, 34, 179);
+  border-radius: 30px;
+  padding: 5px;
+  padding-left: 10px;
+  font-weight: bold;
+  font-size: 15px;
+  scale: 0.8;
+  transition: all ease 0.3s;
+}
+input:focus {
+  scale: 1;
+}
+input::placeholder {
+  color: purple;
+  font-weight: bold;
+  font-size: 15px;
+}
+.emialVerify {
+  width: 230px;
+}
+button {
+  width: 60%;
+  padding: 5px;
+  font-weight: bold;
+  background-color: rgb(11, 128, 0);
+  color: white;
+  border: 1px solid white;
+  border-radius: 80px;
+  transition: all ease 0.3s;
+  font-size: 15px;
+  margin-top: -30px;
+}
+button:hover {
+  scale: 0.9;
+}
+.ancer {
+  margin-top: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+a {
+  color: blue;
+  text-decoration: none;
+  font-size: 17px;
+}
+a:hover {
+  text-decoration: white underline;
+}
